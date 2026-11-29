@@ -7,7 +7,7 @@
   // The colour rules live in theme.js: loaded before this file on the page, required in Node's tests.
   var colours = (root.Frameflow && root.Frameflow.theme) || require("./theme.js");
 
-  var VERSION = "0.5.0";
+  var VERSION = "0.5.1";
 
   var KINDS = ["phone", "tablet", "desktop", "website"];
   var LANGUAGES = ["en", "ar"];

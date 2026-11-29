@@ -3,6 +3,13 @@
 All notable changes to this project. The version is `VERSION` in
 `skills/frameflow/assets/template/frameflow/model.js`.
 
+## [0.5.1] - 2026-11-29
+
+### Changed
+
+- New README picture: four framed storyboard pages on a shelf, one each for a website, a desktop app, a
+  tablet app and a phone app, in their own colours. Only the version number changed in the skill.
+
 ## [0.5.0] - 2026-11-20
 
 ### Added

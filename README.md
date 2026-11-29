@@ -1,6 +1,6 @@
 # frameflow
 
-![frameflow: four storyboard pages standing one behind the other, each in its app's own colours: a website, a desktop app, a tablet app and a phone app](media/frameflow-hero-v2.png)
+![frameflow: turn an app idea into a storyboard your client can approve. Four framed storyboard pages on a shelf, each in its app's own colours: a website, a desktop app, a tablet app and a phone app](media/frameflow-hero-v3.jpg)
 
 **Turn an app idea into a storyboard your client can approve.**
 
@@ -14,7 +14,7 @@ The skill is the folder [`skills/frameflow/`](skills/frameflow/): its instructio
 [`SKILL.md`](skills/frameflow/SKILL.md), and a page template that draws the storyboard in any browser.
 **Nothing to install.**
 
-**Version 0.5.0** · [Current and historical test evidence](TESTING.md)
+**Version 0.5.1** · [Current and historical test evidence](TESTING.md)
 
 ---
 
