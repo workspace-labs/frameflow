@@ -3,6 +3,13 @@
 All notable changes to this project. The version is `VERSION` in
 `skills/frameflow/assets/template/frameflow/model.js`.
 
+## [0.5.2] - 2026-12-14
+
+### Fixed
+
+- The template placeholder test now accepts LF and CRLF line endings, so it also passes in a Windows
+  checkout. Only the version number changed in the skill.
+
 ## [0.5.1] - 2026-11-29
 
 ### Changed

@@ -299,7 +299,7 @@ test("a second # line is refused", () => {
 
 test("the template's own placeholder reads with no problems", () => {
   const page = fs.readFileSync(path.join(__dirname, "../skills/frameflow/assets/template/storyboard.html"), "utf8");
-  const m = /<script type="text\/markdown" id="app-flow">\n([\s\S]*?)<\/script>/.exec(page);
+  const m = /<script type="text\/markdown" id="app-flow">\r?\n([\s\S]*?)<\/script>/.exec(page);
   assert.ok(m, "the template has its app-flow block");
   assert.deepEqual(parse(m[1]).problems, []);
 });
